@@ -162,3 +162,16 @@ body {
     height: 100%;
     object-fit: contain;
 }
+
+.updateHeader {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.updateHeaderText {
+    font-size: 2rem;
+    flex: 1;
+    color: navy;
+    text-align:Left;
+}
